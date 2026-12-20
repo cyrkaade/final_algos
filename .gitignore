@@ -1,0 +1,9 @@
+references/
+.build/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.venv/
+*.zip
+~$*
